@@ -1,0 +1,26 @@
+# Minecraft Server Files
+logs/
+crash-reports/
+world/
+world_nether/
+world_the_end/
+usercache.json
+banned-players.json
+banned-ips.json
+ops.json
+whitelist.json
+eula.txt
+
+*.jar
+libraries/
+versions/
+server.jar
+
+# Server backups
+backups/
+*.backup
+
+# OS files
+.DS_Store
+Thumbs.db
+
